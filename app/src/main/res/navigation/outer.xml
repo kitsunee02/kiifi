@@ -16,6 +16,9 @@
         <action
             android:id="@+id/about"
             app:destination="@id/about_fragment" />
+        <action
+            android:id="@+id/sync"
+            app:destination="@id/sync_fragment" />
     </fragment>
     <fragment
         android:id="@+id/root_preferences_fragment"
@@ -33,6 +36,9 @@
         <action
             android:id="@+id/audio_peferences"
             app:destination="@id/audio_preferences_fragment" />
+        <action
+            android:id="@+id/local_sync"
+            app:destination="@id/sync_fragment" />
         <action
             android:id="@+id/music_locations_settings"
             app:destination="@id/music_locations_dialog" />
@@ -105,4 +111,9 @@
         android:name="io.github.kitsunee02.kiifi.settings.AboutFragment"
         android:label="dialog_about"
         tools:layout="@layout/fragment_about" />
+
+    <fragment
+        android:id="@+id/sync_fragment"
+        android:name="io.github.kitsunee02.kiifi.sync.SyncFragment"
+        android:label="sync_fragment" />
 </navigation>

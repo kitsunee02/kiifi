@@ -45,4 +45,20 @@
 
     </PreferenceCategory>
 
+    <PreferenceCategory app:title="@string/lbl_local_sync">
+
+        <Preference
+            app:key="@string/set_key_sync_open"
+            app:summary="@string/set_sync_desc"
+            app:title="@string/lbl_local_sync" />
+
+        <io.github.kitsunee02.kiifi.settings.ui.IntListPreference
+            app:defaultValue="0"
+            app:entries="@array/entries_sync_match"
+            app:entryValues="@array/values_sync_match"
+            app:key="@string/set_key_sync_match_mode"
+            app:title="@string/set_sync_match_mode" />
+
+    </PreferenceCategory>
+
 </PreferenceScreen>

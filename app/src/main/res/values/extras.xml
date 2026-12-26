@@ -21,4 +21,44 @@
     <string name="lng_no_plays">No plays counted yet.</string>
     <string name="fmt_stats_total">Time listened: %1$d h %2$d min</string>
     <string name="fmt_stats_song">%1$d. %2$s — %3$s (plays: %4$d)</string>
+
+    <string name="set_key_sync_open" translatable="false">kiifi_sync_open</string>
+    <string name="set_key_sync_folder" translatable="false">kiifi_sync_folder</string>
+    <string name="set_key_sync_match_mode" translatable="false">kiifi_sync_match_mode</string>
+
+    <string name="lbl_local_sync">Local sync</string>
+    <string name="set_sync_desc">Sync music over Wi-Fi with another kiifi device</string>
+    <string name="set_sync_match_mode">Duplicate detection</string>
+    <string name="set_sync_match_path_size">Path and file size (fast)</string>
+    <string name="set_sync_match_content_hash">Content fingerprint (ignores folders)</string>
+
+    <string name="lbl_sync_pick_folder">Select music folder</string>
+    <string name="fmt_sync_folder">Music folder: %s</string>
+    <string name="lbl_sync_accept">Accept</string>
+    <string name="lbl_sync_decline">Decline</string>
+    <string name="lbl_sync_connect">Connect by address</string>
+    <string name="lbl_sync_address_hint">Other phone\'s address, e.g. 192.168.43.1:48291</string>
+    <string name="lng_sync_ready">Ready. Open this screen on both phones.</string>
+    <string name="lng_sync_comparing">Comparing libraries…</string>
+    <string name="lng_sync_no_peers">No nearby phones found yet.</string>
+    <string name="lng_sync_no_network">Connect to Wi-Fi or a hotspot, then reopen this screen.</string>
+    <string name="fmt_sync_address">This phone:\n%s</string>
+    <string name="fmt_sync_connecting">Waiting for the other phone to accept. PIN %s</string>
+    <string name="fmt_sync_incoming">%1$s wants to sync. Check that it shows PIN %2$s.</string>
+    <string name="fmt_sync_progress">File %1$d: %2$s</string>
+    <string name="fmt_sync_progress_total">File %1$d of %2$d: %3$s</string>
+    <string name="fmt_sync_done">Done. Received %1$d, sent %2$d.</string>
+    <string name="fmt_sync_failed">Sync stopped: %s</string>
+    <string name="err_sync_permission">Local sync needs permission to reach nearby devices</string>
+    <string name="err_sync_address">Enter the address with its port, like 192.168.43.1:48291</string>
+
+    <string-array name="entries_sync_match">
+        <item>@string/set_sync_match_path_size</item>
+        <item>@string/set_sync_match_content_hash</item>
+    </string-array>
+
+    <integer-array name="values_sync_match">
+        <item>0</item>
+        <item>1</item>
+    </integer-array>
 </resources>

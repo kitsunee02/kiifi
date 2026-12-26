@@ -15,6 +15,11 @@
         app:showAsAction="ifRoom" />
 
     <item
+        android:id="@+id/action_sync"
+        android:title="@string/lbl_local_sync"
+        app:showAsAction="never" />
+
+    <item
         android:id="@+id/action_stats"
         android:title="@string/lbl_stats"
         app:showAsAction="never" />

@@ -8,6 +8,7 @@
 - Playback speed from 0.5× to 2× (player screen, ⋮ menu)
 - Listening stats (home screen, ⋮ menu), stored only on your device
 - Shake to skip (Settings → Audio, off by default)
+- Local sync: copy missing songs both ways between two phones on the same Wi-Fi or hotspot (home screen, ⋮ menu). Nothing is deleted. The transfer is not encrypted, so use a network you trust
 - Everything from Auxio: playlists, ReplayGain, gapless playback, widgets, Android Auto
 
 ## Building

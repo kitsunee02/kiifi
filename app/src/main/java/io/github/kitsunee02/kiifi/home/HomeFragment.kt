@@ -198,6 +198,10 @@ class HomeFragment : SelectionFragment<FragmentHomeBinding>() {
                 findNavController().navigateSafe(HomeFragmentDirections.search())
                 true
             }
+            R.id.action_sync -> {
+                homeModel.showSync()
+                true
+            }
             R.id.action_stats -> {
                 showStatsDialog()
                 true

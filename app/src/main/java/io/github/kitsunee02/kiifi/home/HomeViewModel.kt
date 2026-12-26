@@ -269,6 +269,10 @@ constructor(
         showOuter.put(Outer.Settings)
     }
 
+    fun showSync() {
+        showOuter.put(Outer.Sync)
+    }
+
     fun showAbout() {
         showOuter.put(Outer.About)
     }
@@ -278,4 +282,6 @@ sealed interface Outer {
     data object Settings : Outer
 
     data object About : Outer
+
+    data object Sync : Outer
 }

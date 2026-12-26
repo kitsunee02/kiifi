@@ -16,8 +16,8 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
  
-#ifndef AUXIO_JSTRINGREF_H
-#define AUXIO_JSTRINGREF_H
+#ifndef KIIFI_JSTRINGREF_H
+#define KIIFI_JSTRINGREF_H
 
 #include <jni.h>
 #include <taglib/tstring.h>
@@ -43,4 +43,4 @@ private:
     jstring string;
 };
 
-#endif //AUXIO_JSTRINGREF_H
+#endif //KIIFI_JSTRINGREF_H

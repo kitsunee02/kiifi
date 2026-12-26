@@ -16,8 +16,8 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
  
-#ifndef AUXIO_UTIL_H
-#define AUXIO_UTIL_H
+#ifndef KIIFI_UTIL_H
+#define KIIFI_UTIL_H
 
 #include <jni.h>
 #include <android/log.h>
@@ -28,4 +28,4 @@
 #define LOGD(...) \
   ((void)__android_log_print(ANDROID_LOG_DEBUG, LOG_TAG, __VA_ARGS__))
 
-#endif //AUXIO_UTIL_H
+#endif //KIIFI_UTIL_H

@@ -16,8 +16,8 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
  
-#ifndef AUXIO_JTAGMAP_H
-#define AUXIO_JTAGMAP_H
+#ifndef KIIFI_JTAGMAP_H
+#define KIIFI_JTAGMAP_H
 
 #include <jni.h>
 #include <string_view>
@@ -64,4 +64,4 @@ private:
     jmethodID jArrayListAddMethod;
 };
 
-#endif //AUXIO_JTAGMAP_H
+#endif //KIIFI_JTAGMAP_H

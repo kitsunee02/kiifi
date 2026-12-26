@@ -16,8 +16,8 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
  
-#ifndef AUXIO_JOBJECTREF_H
-#define AUXIO_JOBJECTREF_H
+#ifndef KIIFI_JOBJECTREF_H
+#define KIIFI_JOBJECTREF_H
 
 #include <jni.h>
 #include <memory>
@@ -41,4 +41,4 @@ private:
     jobject object;
 };
 
-#endif //AUXIO_JOBJECTREF_H
+#endif //KIIFI_JOBJECTREF_H

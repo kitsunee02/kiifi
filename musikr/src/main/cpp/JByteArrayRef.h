@@ -16,8 +16,8 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
  
-#ifndef AUXIO_JBYTEARRAYREF_H
-#define AUXIO_JBYTEARRAYREF_H
+#ifndef KIIFI_JBYTEARRAYREF_H
+#define KIIFI_JBYTEARRAYREF_H
 
 #include <jni.h>
 #include <taglib/tbytevector.h>
@@ -42,4 +42,4 @@ private:
     jbyteArray array;
 };
 
-#endif //AUXIO_JBYTEARRAYREF_H
+#endif //KIIFI_JBYTEARRAYREF_H

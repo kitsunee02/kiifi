@@ -10,7 +10,6 @@
     <string name="set_personalize">Персаналізаваць</string>
     <string name="lng_observing">Адсочванне змяненняў у вашай музычнай бібліятэцы…</string>
     <string name="lng_queue_added">Дададзены ў чаргу</string>
-    <string name="lbl_author_name">Распрацавана Аляксандрам Кейпхартам</string>
     <string name="set_bar_action">Карыстальніцкае дзеянне панэлі прайгравання</string>
     <string name="set_play_song_from_album">Прайграць з альбома</string>
     <string name="set_separators_comma">Коска (,)</string>
@@ -87,7 +86,6 @@
     <string name="lbl_bitrate">Бітрэйт</string>
     <string name="lbl_sample_rate">Частата дыскрэтызацыі</string>
     <string name="lbl_reset">Скінуць</string>
-    <string name="lbl_wiki">Вікі</string>
     <string name="lbl_save">Захаваць</string>
     <string name="lbl_version">Версія</string>
     <string name="set_black_mode_desc">Выкарыстоўвайце чыста чорную цёмную тэму</string>
@@ -124,7 +122,7 @@
     <string name="desc_skip_next">Перайсці да наступнай песні</string>
     <string name="desc_skip_prev">Перайсці да апошняй песні</string>
     <string name="desc_change_repeat">Змяніць рэжым паўтору</string>
-    <string name="desc_auxio_icon">Значок Auxio</string>
+    <string name="desc_kiifi_icon">Значок Kiifi</string>
     <string name="desc_shuffle">Ўключыце або выключыце перамешванне</string>
     <string name="desc_remove_song">Выдаліць гэтую песню з чаргі</string>
     <string name="desc_exit">Спыніць прайграванне</string>
@@ -294,15 +292,11 @@
     <string name="lbl_import_playlist">Імпартаваць плэйліст</string>
     <string name="lbl_replaygain_track">Рэгуляванне ReplayGain песні</string>
     <string name="lbl_replaygain_album">Рэгуляванне ReplayGain альбома</string>
-    <string name="lbl_author">Аўтар</string>
-    <string name="lbl_donate">Ахвярнасць</string>
-    <string name="lbl_supporters">Прыхільнікі</string>
-    <string name="lng_supporters_promo">Ахвяруйце на праект, каб ваша імя было дададзена тут!</string>
     <string name="set_remember_pause">Запамінаць паўзу</string>
     <string name="set_remember_pause_desc">Пакідаць прайграванне/паўзу падчас пропуску або рэдагаванні чаргі</string>
     <string name="set_replay_gain_mode_off">Адкл.</string>
     <string name="lbl_start_playback">Пачаць прайграванне</string>
-    <string name="lng_tasker_start">Запускаць auxio, выкарыстоўваючы раней захаваны стан. Калі захаваны стан недаступны, усе песні будуць ператасаваныя. Прайграванне пачнецца неадкладна. \n \nПапярэджанне: будзьце асцярожныя пры кіраванні гэтай службай, калі вы закрыеце яе, а затым паспрабуеце выкарыстоўваць зноў, вы, верагодна, прывядзеце да збою прыкладання.</string>
+    <string name="lng_tasker_start">Запускаць kiifi, выкарыстоўваючы раней захаваны стан. Калі захаваны стан недаступны, усе песні будуць ператасаваныя. Прайграванне пачнецца неадкладна. \n \nПапярэджанне: будзьце асцярожныя пры кіраванні гэтай службай, калі вы закрыеце яе, а затым паспрабуеце выкарыстоўваць зноў, вы, верагодна, прывядзеце да збою прыкладання.</string>
     <string name="lbl_more">Больш</string>
     <string name="cnt_mp4">MPEG-4, які змяшчае %s</string>
     <string name="def_album">Невядомы альбом</string>
@@ -310,7 +304,6 @@
     <string name="lng_empty_genres">Тут будуць адлюстроўвацца вашыя жанры.</string>
     <string name="cdc_alac">Apple Lossless Audio Codec (ALAC)</string>
     <string name="cdc_unknown">Невядомы</string>
-    <string name="lbl_email">Адправіць электронны ліст</string>
     <string name="lbl_feedback">Водгукі</string>
     <string name="lng_empty_songs">Вашыя песні будуць адлюстроўвацца тут.</string>
     <string name="lng_empty_artists">Тут з\'явяцца вашыя выканаўцы.</string>

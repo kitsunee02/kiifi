@@ -16,8 +16,8 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
  
-#ifndef AUXIO_JINPUTSTREAM_H
-#define AUXIO_JINPUTSTREAM_H
+#ifndef KIIFI_JINPUTSTREAM_H
+#define KIIFI_JINPUTSTREAM_H
 
 #include <jni.h>
 #include "JObjectRef.h"
@@ -127,4 +127,4 @@ private:
     jint readBlockImpl(TagLib::ByteVector &buf);
 };
 
-#endif //AUXIO_JINPUTSTREAM_H
+#endif //KIIFI_JINPUTSTREAM_H

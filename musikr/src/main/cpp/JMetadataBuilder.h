@@ -16,8 +16,8 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
  
-#ifndef AUXIO_JMETADATABUILDER_H
-#define AUXIO_JMETADATABUILDER_H
+#ifndef KIIFI_JMETADATABUILDER_H
+#define KIIFI_JMETADATABUILDER_H
 
 #include <jni.h>
 #include <string_view>
@@ -58,4 +58,4 @@ private:
     JTagMap mp4;
 };
 
-#endif //AUXIO_JMETADATABUILDER_H
+#endif //KIIFI_JMETADATABUILDER_H

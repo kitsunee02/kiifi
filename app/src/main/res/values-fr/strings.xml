@@ -24,7 +24,6 @@
     <string name="lbl_version">Version</string>
     <string name="lbl_code">Code source</string>
     <string name="lbl_licenses">Licences</string>
-    <string name="lbl_author_name">Développé par Alexandre Capehart</string>
     <string name="set_root_title">Paramètres</string>
     <string name="set_ui">Apparence</string>
     <string name="set_theme">Thème</string>
@@ -114,7 +113,7 @@
     <string name="lbl_album_remix">Album de remix</string>
     <string name="lbl_genre">Genre</string>
     <string name="lbl_equalizer">Égaliseur</string>
-    <string name="desc_auxio_icon">Icône Auxio</string>
+    <string name="desc_kiifi_icon">Icône Kiifi</string>
     <string name="desc_no_cover">Pochette de l\'album</string>
     <string name="def_genre">Genre inconnu</string>
     <string name="clr_dynamic">Dynamique</string>
@@ -131,7 +130,6 @@
     <string name="clr_deep_purple">Violet foncé</string>
     <string name="cdc_mp3">Audio MPEG-1</string>
     <string name="err_index_failed">Échec du chargement de la musique</string>
-    <string name="lbl_wiki">Wiki</string>
     <string name="cdc_mp4">Audio MPEG-4</string>
     <string name="def_date">Pas de date</string>
     <string name="desc_album_cover">Pochette de l\'album pour %s</string>
@@ -279,15 +277,11 @@
     <string name="lbl_replaygain_track">Réglage du titre ReplayGain</string>
     <string name="lbl_replaygain_album">Réglage de l\'album ReplayGain</string>
     <string name="err_export_failed">Impossible d\'exporter la playlist dans ce fichier</string>
-    <string name="lbl_author">Auteur</string>
     <string name="err_import_failed">Impossible d’importer une playlist depuis ce fichier</string>
     <string name="lbl_empty_playlist">Playlist vide</string>
     <string name="lbl_import_playlist">Importer une playlist</string>
     <string name="lbl_path">Chemin</string>
-    <string name="lbl_donate">Faire un don</string>
     <string name="lng_playlist_imported">Playlist importée</string>
-    <string name="lbl_supporters">Soutiens</string>
-    <string name="lng_supporters_promo">Faites un don au projet pour que votre nom soit ajouté ici !</string>
     <string name="set_remember_pause">Garder la pause</string>
     <string name="set_remember_pause_desc">La lecture/pause reste active lors du passage à la file d\'attente ou de sa modification</string>
     <string name="lbl_export">Exporter</string>
@@ -299,11 +293,10 @@
     <string name="lbl_windows_paths">Utiliser les chemins compatibles Windows</string>
     <string name="set_replay_gain_mode_off">Désactivé</string>
     <string name="lbl_start_playback">Démarrer la lecture</string>
-    <string name="lng_tasker_start">Démarre Auxio en utilisant le dernier état enregistré. S\'il n\'y en a aucun, tous les titres seront remélangés et la lecture commencera immédiatement.\n\nATTENTION : Faites attention en contrôlant ce service, si vous le fermez puis essayez de l\'utiliser à nouveau, vous ferez probablement planter l\'appli.</string>
+    <string name="lng_tasker_start">Démarre Kiifi en utilisant le dernier état enregistré. S\'il n\'y en a aucun, tous les titres seront remélangés et la lecture commencera immédiatement.\n\nATTENTION : Faites attention en contrôlant ce service, si vous le fermez puis essayez de l\'utiliser à nouveau, vous ferez probablement planter l\'appli.</string>
     <string name="lbl_more">Plus</string>
     <string name="lbl_feedback">Avis</string>
     <string name="lbl_github">Faire un ticket sur GitHub</string>
-    <string name="lbl_email">Envoyer un courriel</string>
     <string name="cdc_unknown">Inconnu</string>
     <string name="cnt_mp4">MPEG-4 contenant %s</string>
     <string name="lng_empty_songs">Vos titres s\'afficheront ici.</string>

@@ -1,28 +1,42 @@
 name: Android Build
 
+on:
+  push:
+  workflow_dispatch:
+
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
     - name: Install ninja-build
-      run: sudo apt-get install -y ninja-build
+      run: sudo apt-get update && sudo apt-get install -y ninja-build
     - name: Clone repository
       uses: actions/checkout@v4
-    - name: Clone submodules
-      run: git submodule update --init --recursive
+    - name: Fetch external code
+      run: |
+        git submodule update --init --recursive
+        # A copy uploaded without its submodule links needs them fetched by commit.
+        fetch() {
+          if [ -z "$(ls -A "$1" 2>/dev/null)" ]; then
+            git init -q "$1"
+            git -C "$1" fetch -q --depth 1 "$2" "$3"
+            git -C "$1" checkout -q FETCH_HEAD
+            git -C "$1" submodule update --init --recursive
+          fi
+        }
+        fetch media https://github.com/OxygenCobalt/media.git d331ef1ff5acaa6f170fa99168b746109f912d54
+        fetch musikr/src/main/cpp/taglib https://github.com/taglib/taglib.git 5d63187a8b8d291cbf4f77d1bb973bc5ee91cf03
     - name: Set up JDK 21
       uses: actions/setup-java@v4
       with:
         java-version: "21"
         distribution: "jetbrains"
         cache: gradle
-    - name: Grant execute permission for gradlew
-      run: chmod +x gradlew
     - name: Build debug APK with Gradle
-      run: ./gradlew app:packageDebug
-    - name: Upload debug APK artifact
+      run: chmod +x gradlew && ./gradlew app:packageDebug
+    - name: Upload debug APK
       uses: actions/upload-artifact@v4
       with:
-        name: Auxio_Canary
+        name: kiifi-debug
         path: ./app/build/outputs/apk/debug/app-debug.apk

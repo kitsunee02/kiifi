@@ -1,1 +1,1 @@
-A simple, rational music player
+A local music player with a sleep timer, speed control and listening stats

@@ -16,8 +16,8 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
  
-#ifndef AUXIO_JCLASSREF_H
-#define AUXIO_JCLASSREF_H
+#ifndef KIIFI_JCLASSREF_H
+#define KIIFI_JCLASSREF_H
 
 #include <jni.h>
 
@@ -42,4 +42,4 @@ private:
     jclass clazz;
 };
 
-#endif //AUXIO_JCLASSREF_H
+#endif //KIIFI_JCLASSREF_H

@@ -20,12 +20,12 @@
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
 
--keep class org.oxycblt.musikr.metadata.NativeInputStream { *; }
--keep class org.oxycblt.musikr.metadata.Metadata { *; }
--keep class org.oxycblt.musikr.metadata.Properties { *; }
--keep class org.oxycblt.musikr.metadata.NativeTagMap { *; }
--keep class org.oxycblt.musikr.metadata.MetadataResult { *; }
--keep class org.oxycblt.musikr.metadata.MetadataResult$Success { *; }
--keep class org.oxycblt.musikr.metadata.MetadataResult$NoMetadata { *; }
--keep class org.oxycblt.musikr.metadata.MetadataResult$NotAudio { *; }
--keep class org.oxycblt.musikr.metadata.MetadataResult$ProviderFailed { *; }
+-keep class io.github.kitsunee02.kiifi.musikr.metadata.NativeInputStream { *; }
+-keep class io.github.kitsunee02.kiifi.musikr.metadata.Metadata { *; }
+-keep class io.github.kitsunee02.kiifi.musikr.metadata.Properties { *; }
+-keep class io.github.kitsunee02.kiifi.musikr.metadata.NativeTagMap { *; }
+-keep class io.github.kitsunee02.kiifi.musikr.metadata.MetadataResult { *; }
+-keep class io.github.kitsunee02.kiifi.musikr.metadata.MetadataResult$Success { *; }
+-keep class io.github.kitsunee02.kiifi.musikr.metadata.MetadataResult$NoMetadata { *; }
+-keep class io.github.kitsunee02.kiifi.musikr.metadata.MetadataResult$NotAudio { *; }
+-keep class io.github.kitsunee02.kiifi.musikr.metadata.MetadataResult$ProviderFailed { *; }

@@ -44,7 +44,7 @@ import com.google.android.material.motion.MotionUtils
 import kotlin.math.abs
 import kotlin.math.max
 import kotlin.math.min
-import org.oxycblt.auxio.R
+import io.github.kitsunee02.kiifi.R
 import timber.log.Timber
 
 /**
@@ -555,7 +555,7 @@ constructor(
         waveTransitionAnimation = null
 
         // Use a standard M3 animation
-        // Not using Auxio anim utils due to this being outside the Auxio pkg
+        // Not using Kiifi anim utils due to this being outside the Kiifi pkg
         // TODO: Could move it inside the pkg honestly
         val springAnimation =
             SpringAnimation(FloatValueHolder(currentAmplitudeFraction)).apply {
